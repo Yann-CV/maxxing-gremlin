@@ -1,0 +1,20 @@
+{
+  "name": "@your-npm-username/gremlin",
+  "version": "0.1.0",
+  "description": "Run your coding agent during scheduled calendar slots.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yann-CV/maxxing-gremlin.git"
+  },
+  "bin": {
+    "gremlin": "./npm/gremlin.cjs"
+  },
+  "files": [
+    "npm/gremlin.cjs",
+    "npm/dist/"
+  ],
+  "scripts": {
+    "prepack": "node npm/build.cjs"
+  }
+}
